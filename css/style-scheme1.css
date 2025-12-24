@@ -1,0 +1,55 @@
+html {
+	background-color: #ff7f66;
+}
+
+.sidebar {
+	background-color: #fff6e5;
+}
+
+.content,
+.content select,
+.tab-container .tabs li.active:after,
+.owl-carousel .owl-dots .owl-dot span {
+	background-color: #3e454c;
+}
+
+button:hover,
+button:focus,
+input[type=submit]:hover,
+input[type=submit]:focus,
+input[type=reset]:hover,
+input[type=reset]:focus,
+input[type=button]:hover,
+input[type=button]:focus,
+.button:hover,
+.button:focus,
+.pagination .page-numbers:hover,
+.pagination .page-numbers:focus,
+.pagination .page-numbers.current,
+button.filled,
+input[type=submit].filled,
+input[type=reset].filled,
+input[type=button].filled,
+.button.filled,
+a.social-link:focus,
+a.social-link:hover,
+.pricing-table .special .price-title {
+	color: #3e454c;
+}
+
+.site-branding .menu-toggle.toggle-on {
+	color: #fff6e5;
+}
+
+@media screen and (min-width: 46.25em) {
+	.languages a:after {
+		background-color: #ff7f66;
+	}
+}
+
+@media screen and (min-width: 59.6875em) {
+	.owl-carousel .owl-prev,
+	.owl-carousel .owl-next {
+		background-color: #3e454c;
+	}
+}

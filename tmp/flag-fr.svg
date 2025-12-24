@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="600">
+<rect width="900" height="600" style="fill: rgb(244, 42, 65);"/>
+<rect width="600" height="600" x="300" style="fill: rgb(255, 255, 255);"/>
+<rect width="300" height="600" x="600" style="fill: rgb(0, 32, 159);"/>
+</svg>
